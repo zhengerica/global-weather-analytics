@@ -1,25 +1,48 @@
-<main class="dashboard">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-    <section class="chart-card world-map">
-        <iframe src="../data/interactivemap.csv"
-                title="Global Weather Explorer">
-        </iframe>
-    </section>
+<body>
 
-    <div class="bottom-row">
+    <header>
+        <h1>Global Weather Dashboard</h1>
+        <p>Exploring weather conditions across 20 global cities</p>
+    </header>
 
-        <section class="chart-card">
-            <iframe src="../data/globalcityrankings.csv"
-                    title="Global City Temperature Rankings">
+    <main class="dashboard">
+
+        <section class="chart-card world-map">
+            <iframe src="interactivemap.html"
+                    title="Global Weather Explorer">
             </iframe>
         </section>
 
-        <section class="chart-card">
-            <iframe src="../data/weathervariation.csv"
-                    title="Hourly Temperature Variation">
-            </iframe>
-        </section>
+        <div class="bottom-row">
 
-    </div>
+            <section class="chart-card">
+                <iframe src="globalcityrankings.html"
+                        title="Global City Temperature Rankings">
+                </iframe>
+            </section>
 
-</main>
+            <section class="chart-card">
+                <iframe src="weathervariation.html"
+                        title="Hourly Temperature Variation">
+                </iframe>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Source: OpenWeatherMap | Observations from 8 December 2026</p>
+    </footer>
+
+</body>
+</html>
