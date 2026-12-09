@@ -1,30 +1,25 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Global Weather Dashboard</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+<main class="dashboard">
 
-    <header>
-        <h1>Global Weather Dashboard</h1>
-        <p>Exploring weather conditions across 20 global cities</p>
-    </header>
+    <section class="chart-card world-map">
+        <iframe src="interactivemap.html"
+                title="Global Weather Explorer">
+        </iframe>
+    </section>
 
-    <main class="dashboard">
+    <div class="bottom-row">
 
         <section class="chart-card">
-            <h2>Global Weather Explorer</h2>
-            <p>Compare weather observations across cities using the interactive map.</p>
-
-            <iframe src="world_map.html"
-                    title="Interactive World Weather Map">
+            <iframe src="globalcityrankings.html"
+                    title="Global City Temperature Rankings">
             </iframe>
         </section>
 
-    </main>
+        <section class="chart-card">
+            <iframe src="weathervariation.html"
+                    title="Hourly Temperature Variation">
+            </iframe>
+        </section>
 
-</body>
-</html>
+    </div>
+
+</main>
