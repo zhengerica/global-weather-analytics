@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Global Weather Dashboard</title>
+    <title>Global Weather Dashboard | World Map</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -14,30 +14,18 @@
         <p>Exploring weather conditions across 20 global cities</p>
     </header>
 
-    <main class="dashboard">
+    <nav class="navigation">
+        <a href="index.html" aria-current="page">World Map</a>
+        <a href="rankings.html">City Rankings</a>
+        <a href="variation.html">Hourly Variation</a>
+    </nav>
 
-        <section class="chart-card world-map">
+    <main class="dashboard">
+        <section class="chart-card">
             <iframe src="interactivemap.html"
                     title="Global Weather Explorer">
             </iframe>
         </section>
-
-        <div class="bottom-row">
-
-            <section class="chart-card">
-                <iframe src="globalcityrankings.html"
-                        title="Global City Temperature Rankings">
-                </iframe>
-            </section>
-
-            <section class="chart-card">
-                <iframe src="weathervariation.html"
-                        title="Hourly Temperature Variation">
-                </iframe>
-            </section>
-
-        </div>
-
     </main>
 
     <footer>
